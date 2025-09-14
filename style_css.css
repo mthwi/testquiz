@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 2em; }
+h1 { color: #2277aa; }
+#quiz { margin-bottom: 1em; }
+label { display: block; margin: 0.5em 0; }
+#result { margin-top: 2em; font-weight: bold; color: green; }
+button { padding: 0.5em 1em; font-size: 1em; }
